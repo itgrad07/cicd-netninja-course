@@ -1,5 +1,8 @@
 import express from "express";
 import { quotes, filterQuotes } from "./quotes.js";
+import dotenv from "dotenv";
+
+dotenv.config();
 
 const app = express();
 
